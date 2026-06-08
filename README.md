@@ -39,7 +39,7 @@ Implemented:
 
 ## Compilation
 
-g++ main.cpp LinkedList.cpp BST.cpp -o ds
+g++ main.cpp linkedlist.cpp bst.cpp -o ds
 
 Run:
 
